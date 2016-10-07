@@ -1,1 +1,1 @@
-![nature](https://static.pexels.com/photos/3247/nature-forest-industry-rails.jpg)
+http://static1.uk.businessinsider.com/image/56a24731c08a80431d8b90d5-960/iphone-7-concept-curved-display.jpg
